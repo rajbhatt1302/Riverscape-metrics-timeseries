@@ -1,6 +1,9 @@
-geopandas
 numpy
-matplotlib
-shapely
-joblib
-tqdm
+pandas
+scipy
+pymannkendall
+geopandas
+shapely>=2.0
+rasterio
+networkx
+centerline
