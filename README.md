@@ -4,8 +4,6 @@ Code and data for the Ganga riverscape study (Kanpur to Patna, 147 DGOs of about
 
 *An R-based workflow and user interfaces to explore multi-spatiotemporal patterns of riverscapes using Google Earth Engine and LANDSAT data archives: Insight from the Ganga River*
 
-The scripts follow the steps of the Materials and Methods section. 
-
 ## Workflow
 
 | Step | Script |
